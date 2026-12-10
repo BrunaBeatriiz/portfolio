@@ -1,204 +1,155 @@
-/* @charset "UTF-8";
+/* ===== HERO RESPONSIVO ===== */
 
-@media screen and (min-width: 768px) and (max-width: 992px){
-    body{ */
-        /* background-image: linear-gradient(to right,
-        #d6c5d994,
-        #84B1D9,
-        #0D448C,
-        #02142ca2
-        ) */
-    /* }
-    
-    div#principal>header>h1 {
-        font-size: 1.7em;
-    }
-    
-    
-    div#principal>header>nav>a {
-        font-size: 1.1em;
-        
+/* ===== TABLETS E TELAS MENORES ===== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 75px 7%;
+        background-attachment: scroll;
     }
 
-   
-    
-    
-    div#principal>main>section>h2 {
-        font-size: 1.3em;
-    }
-    
-    div#principal>main>section>p {
-        font-size: 1.1em;
-    }
-    
-    div#principal>main>section>h3 {
-        color: #011526;
-        font-size: 1.2em;
-    }
-    
-    div#principal>main>section>a {
-        display: flex;
-        flex-flow: column nowrap;
-        justify-content: center;
-        align-items: center;
-    }
-    
-    div#principal>main>section>a>img {
-        width: 80%;
-        height:75%;
-    }
-    
-    
-    div#principal>main>section>div#flex-column {
-        display: flex;
-        flex-flow: row   nowrap;
-        justify-content: center;
-        align-items: center;
-    }
-
-    div#principal>main>section>div#flex-column>div.listaflex {
-        display: flex;
-        flex-flow: column  nowrap;
-        justify-content: center;
-        align-items: center;
-    }
-
-    div#principal>main>section>div#flex-column>div.listaflex>a {
-        padding: 5px;
-        margin: 10px;
-    }
-    
-    div#principal>main>section>div#flex-column>div.listaflex>h3 {
-        font-size: 1.2em;
-    }
-    
-    
-    div#principal>main>section>div#flex-column>div.listaflex>a>img {
-        width: 100%;
-        height: 300px;
-    }
-    
-    
-    div#principal>main>section>div#flex-column>div.hr {
-        width: 1px;
-        height: 400px;
-        margin-bottom: 15px;
-        margin-top: 15px;
-
-    }
-
-    div#principal>main>section>div#flex-column>div#none02 {
+    .hero-decoration {
         display: none;
     }
 
-    
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero .description {
+        font-size: 0.95rem;
+    }
+
+    /* PROJETOS */
+
+    #projetos .grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #projetos {
+        margin: 60px 0;
+    }
+
+    /* SKILLS */
+
+    .skills-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 25px;
+    }
+
+    /* SOBRE E CONTATO */
+
+    .sobre-content {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .sobre-contato {
+        padding: 25px 0 0;
+        border-left: none;
+        border-top: 1px solid rgba(184, 149, 92, 0.35);
+    }
+
+    /* RODAPÉ */
+
+    .footer {
+        margin-top: 70px;
+    }
 }
 
-@media screen and (min-width: 992px) {
-    body{ */
-        /* background-image: linear-gradient(to right,
-        #d6c5d994,
-        #84B1D9,
-        #0D448C,
-        #02142ca2
-        ) */
-    /* }
-    div#principal {
-        width: 55%;
-        background-color: whitesmoke;
-        margin: 10px 0px;
-        border-radius: 6px;
-        box-shadow: 2px 2px 4px #ffffff8e;
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 65px 6%;
     }
 
-    div#principal>header>h1 {
-        font-size: 1.7em;
-    }
-    
-    nav{
-        width: 100vw;
+    .hero-eyebrow {
+        font-size: 0.6rem;
+        letter-spacing: 2px;
     }
 
-    nav>a {
-        font-size: 1.1em;
-        
+    .hero .buttons {
+        flex-direction: column;
     }
 
-   
-    
-    div#principal>main>section>h2 {
-        font-size: 1.3em;
+    .hero .btn {
+        width: 90%;
+        text-align: center;
     }
-    
-    div#principal>main>section>p {
-        font-size: 1.1em;
+
+    /* SKILLS */
+
+    .skills-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
     }
-    
-    div#principal>main>section>h3 {
-        color: #011526;
-        font-size: 1.2em;
+
+    #skills h2 {
+        margin-bottom: 35px;
     }
-    
-    div#principal>main>section>a {
+
+    /* SOBRE E CONTATO */
+
+    #sobre {
+        padding-top: 80px;
+    }
+
+    .sobre-text h2 {
+        font-size: 2.3rem;
+    }
+
+    /* RODAPÉ */
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+
+/* ===== TELAS GRANDES ===== */
+
+@media (min-width: 901px) {
+
+    .hero {
+        position: relative;
         display: flex;
-        flex-flow: column nowrap;
-        justify-content: center;
+        flex-direction: row;
         align-items: center;
-    }
-    
-    div#principal>main>section>a>img {
-        width: 80%;
-        height:75%;
-    }
-    
-    
-    div#principal>main>section>div#flex-column {
-        display: flex;
-        flex-flow: row   nowrap;
-        justify-content: center;
-        align-items: center;
+        justify-content: flex-start;
+        padding: 90px 70px;
+        gap: 20px;
     }
 
-    div#principal>main>section>div#flex-column>div.listaflex {
-        display: flex;
-        flex-flow: column  nowrap;
-        justify-content: center;
-        align-items: center;
+    .hero>* {
+        transform: translateY(-50px);
     }
 
-    div#principal>main>section>div#flex-column>div.listaflex>a {
-        padding: 5px;
-        margin: 10px;
-    }
-    
-    div#principal>main>section>div#flex-column>div.listaflex>h3 {
-        font-size: 1.2em;
-    }
-    
-    
-    div#principal>main>section>div#flex-column>div.listaflex>a>img {
+    .hero-content {
+        position: static;
         width: 100%;
-        height: 300px;
-    }
-    
-    
-    div#principal>main>section>div#flex-column>div.hr {
-        width: 1px;
-        height: 400px;
-        margin-bottom: 15px;
-        margin-top: 15px;
-
-    }
-   
-        
-
-    div#principal>main>section>div#flex-column>div#none02 {
-        display: none;
+        max-width: 720px;
+        flex: 0 1 720px;
+        margin: 0;
     }
 
-    footer{
-        width: 100vw;
-        justify-content: space-around;
-        padding: 0px 90px;
+    .hero-signature {
+        position: absolute;
+        left: 70px;
+        bottom: 30px;
+        margin: 0;
+        width: fit-content;
     }
-} */
+
+    .hero-decoration {
+        margin-left: 0;
+        margin-right: 0;
+        flex-shrink: 0;
+    }
+}

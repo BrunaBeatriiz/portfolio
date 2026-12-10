@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
@@ -9,296 +9,279 @@
     <link rel="stylesheet" href="telas.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="shortcut icon" href="img/favicon/favicon-16x16.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 </head>
 
 <body>
-    <nav>
-        <div class="logo">
-            Bruna Beatriz
-        </div>
 
-
-        <div class="nav-links">
-            <a href="#sobre">Sobre</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato" class="none"> Contato</a>
-            <button class="butDark" id="theme-toggle">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-        </div>
-    </nav>
-
-    <div id="principal">
-        <section class="hero">
-            <h1>Olá, eu sou a Bruna Beatriz </h1>
-            <p class="subtitle"> Front-End Developer • JavaScript • React • UI/UX</p>
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="hero-eyebrow">
+                <span class="hero-line">
+                    PORTFOLIO • FRONT-END DEVELOPER
+                </span>
+            </span>
+            <h1>
+                Bruna Beatriz
+            </h1>
+            <h2>Design, tecnologia e experiências digitais.</h2>
             <p class="description">
-                Desenvolvedora Front-End em formação, focada na criação de interfaces intuitivas,
-                responsivas e centradas na experiência do usuário.
+                Desenvolvedora Front-End em formação, focada na criação
+                de interfaces intuitivas, responsivas e centradas
+                na experiência do usuário.
             </p>
             <div class="buttons">
-                <a href="#projetos" class="btn">Ver Projetos</a>
-                <a href="#contato" class="btn outline">Contato</a>
+                <a href="#projetos" class="btn">Explorar projetos ↗</a>
+                <a href="#contato" class="btn outline">Entre em contato</a>
+            </div>
+        </div>
+        <div class="hero-signature">
+            DESIGN <span>•</span> CODE <span>•</span> EXPERIENCE
+        </div>
+    </section>
+
+
+    <main>
+
+
+        <section id="projetos">
+
+            <div class="projects-heading">
+                <span class="section-eyebrow">02 — SELECTED WORKS</span>
+
+                <h2>Projetos</h2>
+
+                <p>
+                    Interfaces, experiências e ideias ganhando vida através do código.
+                </p>
+            </div>
+
+            <div class="grid">
+
+                <!-- CONTROLE DE GASTOS -->
+                <div class="card destaque">
+                    <img src="img/telaControle.png" alt="Projeto Controle de Gastos">
+                    <h3>Controle de Gastos</h3>
+
+
+                    <p class="card-tech">
+                        REACT <span>·</span> JAVASCRIPT <span>·</span> TAILWIND
+                    </p>
+
+
+                    <p class="card-description">
+                        Aplicação em React para organização financeira,
+                        com cadastro de despesas, filtros por período
+                        e visualização de dados.
+                    </p>
+
+
+
+                    <div class="card-buttons">
+                        <a href="https://controle-de-gastos-cyan.vercel.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                        <a href="https://github.com/BrunaBeatriiz/expense-tracker" target="_blank"
+                            rel="noopener noreferrer">Código</a>
+                    </div>
+                </div>
+
+
+                <!-- COSMOS GALLERY -->
+                <div class="card destaque">
+                    <img src="img/fotoGallery.png" alt="Projeto Cosmos Gallery">
+
+                    <h3>Cosmos Gallery</h3>
+
+                    <p class="card-tech">
+                        REACT <span>·</span> JAVASCRIPT <span>·</span> TAILWIND CSS <span>·</span> NASA APOD API
+                    </p>
+
+                    <p class="card-description">
+                        Galeria astronômica que utiliza a API da NASA para explorar
+                        imagens e conteúdos sobre o universo, com integração de dados
+                        e apresentação dinâmica de conteúdo.
+                    </p>
+
+                    <div class="card-buttons">
+                        <a href="https://cosmos-gallery-eight.vercel.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                        <a href="https://github.com/BrunaBeatriiz/cosmos-gallery" target="_blank"
+                            rel="noopener noreferrer">Código</a>
+                    </div>
+                </div>
+
+
+                <!-- REVIEW BOARD -->
+                <div class="card destaque">
+                    <img src="img/fototelaReview.png" alt="Projeto Review Board">
+
+                    <h3>Review Board</h3>
+
+                    <p class="card-tech">
+                        REACT <span>·</span> JAVASCRIPT <span>·</span> TAILWIND CSS
+                    </p>
+
+                    <p class="card-description">
+                        Aplicação para organizar e avaliar favoritos pessoais,
+                        com sistema de notas, categorias, filtros, pesquisa
+                        e armazenamento local.
+                    </p>
+
+                    <div class="card-buttons">
+                        <a href="https://review-board-iota.vercel.app/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                        <a href="https://github.com/BrunaBeatriiz/review-board" target="_blank"
+                            rel="noopener noreferrer">Código</a>
+                    </div>
+                </div>
+
+
+                <!-- JOGO DA VELHA -->
+                <div class="card destaque">
+                    <img src="img/jogo.png" alt="Projeto Jogo da Velha">
+
+                    <h3>Jogo da Velha</h3>
+
+                    <p class="card-tech">
+                        HTML <span>·</span> CSS <span>·</span> JAVASCRIPT
+                    </p>
+
+                    <p class="card-description">
+                        Jogo interativo desenvolvido com JavaScript puro,
+                        explorando lógica de programação, manipulação do DOM
+                        e atualização dinâmica do jogo.
+                    </p>
+
+                    <div class="card-buttons">
+                        <a href="https://brunabeatriiz.github.io/tic-tac-toe-js/" target="_blank"
+                            rel="noopener noreferrer">Demo</a>
+                        <a href="https://github.com/BrunaBeatriiz/tic-tac-toe-js" target="_blank"
+                            rel="noopener noreferrer">Código</a>
+                    </div>
+                </div>
+
+                <!-- LINK PARA OUTROS PROJETOS -->
+                <div id="center">
+                    <a href="projetos.html" class="btn">
+                        Ver mais projetos <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section id="skills">
+            <span class="section-eyebrow">03 — TECHNICAL SKILLS</span>
+
+            <h2>Habilidades</h2>
+
+            <div class="skills-content">
+
+                <div class="skill-group">
+                    <h3>Desenvolvimento</h3>
+                    <ul class="skills-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tecnologias adicionais</h3>
+                    <ul class="skills-list">
+                        <li>Java</li>
+                        <li>C</li>
+                        <li>MySQL</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Conhecimentos e práticas</h3>
+                    <ul class="skills-list">
+                        <li>Consumo de APIs</li>
+                        <li>Gerenciamento de estado</li>
+                        <li>Git e GitHub</li>
+                        <li>Experiência do usuário (UX)</li>
+                        <li>Boas práticas de desenvolvimento</li>
+                    </ul>
+                </div>
+
             </div>
         </section>
-        <main>
-            <section id="sobre">
-                <h2>Sobre mim</h2>
-                <p>
-                    Sou estudante de Engenharia de Software com foco em desenvolvimento Front-End, com interesse em
-                    construir interfaces modernas, acessíveis e funcionais
-
-                </p>
-
-                <p>
-                    Tenho experiência prática com HTML, CSS, JavaScript e React, desenvolvendo projetos práticos que
-                    envolvem gerenciamento de estado, manipulação de dados e organização de código, com foco na
-                    experiência do usuário.
-                    Busco constantemente melhorar minhas habilidades técnicas e criar soluções eficientes.
 
 
-                </p>
-            </section>
-            <section id="projetos">
-                <h2>Projetos</h2>
-                <div class="grid">
-                    <div class="card destaque">
-                        <img src="img/telaControle.png" alt="Projeto controle de gastos">
-                        <h3>Controle de Gastos</h3>
-                        <p>
-                            Aplicação desenvolvida em React para controle de despesas pessoais,
-                            permitindo organização financeira por período e visualização de dados.
-                        </p>
+        <section id="sobre">
 
-                        <p>
-                            O projeto foi construído com foco na experiência do usuário, oferecendo
-                            interface simples, navegação intuitiva e manipulação dinâmica de dados.
-                        </p>
+            <span class="section-eyebrow">04 — ABOUT & CONTACT</span>
 
-                        <p><strong>Funcionalidades:</strong> Cadastro de despesas, filtros por período, visualização de
-                            informações</p>
+            <div class="sobre-content">
 
-                        <p><strong>Tecnologias:</strong> React, JavaScript, Tailwind</p>
+                <div class="sobre-text">
+                    <h2>Além do código.</h2>
 
-                        <div class="card-buttons">
-                            <a href="https://controle-de-gastos-cyan.vercel.app/" target="_blank"
-                                rel="noopener noreferrer">Demo</a>
-                            <a href="https://github.com/BrunaBeatriiz" target="_blank"
-                                rel="noopener noreferrer">Código</a>
-                        </div>
-                    </div>
-                    <div class="grid">
-                        <div class="card destaque">
-                            <img src="img/fotoGallery.png" alt="Projeto controle de gastos">
-                            <h3>Cosmos Gallery</h3>
-                            <p>
-                                Galeria astronômica desenvolvida com React, que utiliza a API
-                                da NASA para explorar imagens e conteúdos sobre o universo.
-                            </p>
+                    <p>
+                        Sou estudante de Engenharia de Software, com foco em
+                        desenvolvimento Front-End e interesse na criação de
+                        interfaces modernas, acessíveis e funcionais.
+                    </p>
 
-                            <p>
-                                Projeto focado na apresentação
-                                de conteúdo, integração com API e organização de componentes.
-                            </p>
+                    <p>
+                        Tenho experiência prática com HTML, CSS, JavaScript e React,
+                        desenvolvendo projetos pessoais e acadêmicos que envolvem
+                        gerenciamento de estado, manipulação de dados e organização
+                        de código. Busco aprimorar continuamente minhas habilidades
+                        e criar experiências digitais intuitivas, sempre considerando
+                        a experiência do usuário.
+                    </p>
+                </div>
 
-                            <p><strong>Funcionalidades:</strong> Consumo de API, search e exibição de imagens.</p>
+                <div class="sobre-contato">
 
-                            <p><strong>Tecnologias:</strong> React, JavaScript, Tailwind CSS e NASA APOD API.</p>
+                    <h3>Vamos conversar?</h3>
 
-                            <div class="card-buttons">
-                                <a href="https://cosmos-gallery-eight.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/BrunaBeatriiz/cosmos-gallery" target="_blank"
-                                    rel="noopener noreferrer">Código</a>
-                            </div>
-                        </div>
+                    <p>
+                        Entre em contato ou acompanhe meus projetos.
+                    </p>
 
+                    <div class="contatos">
 
-                        <div class="hr"></div>
-
-                        <div class="card">
-                            <img src="img/telatarefas.png" alt="Projeto de tarefas">
-                            <h3>Lista de Tarefas</h3>
-                            <p>
-                                Aplicação desenvolvida em React com foco em gerenciamento de tarefas,
-                                permitindo adicionar, remover e marcar itens como concluídos.
-                            </p>
-
-                            <p>
-                                Projeto voltado para prática de manipulação de estado e organização de componentes.
-                            </p>
-                            <p><strong>Funcionalidades:</strong> CRUD completo com React e gerenciamento de estado.</p>
-                            <p><strong>Tecnologias:</strong> React, JavaScript, Tailwind</p>
-
-                            <div class="card-buttons">
-                                <a href="https://curso-react-fr-y6hn.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/BrunaBeatriiz" target="_blank"
-                                    rel="noopener noreferrer">Código</a>
-                            </div>
-                        </div>
-                        <div class="card">
-                            <img src="img/fototelaReview.png" alt="Projeto de tarefas">
-                            <h3>Review Board</h3>
-
-                            <p>
-                                Aplicação desenvolvida em React para organizar e avaliar favoritos pessoais,
-                                permitindo salvar conteúdos, atribuir notas e categorizar itens.
-                            </p>
-
-                            <p>
-                                Projeto criado com foco em manipulação de estado, componentização
-                                e experiência do usuário com filtros e pesquisa dinâmica.
-                            </p>
-
-                            <p>
-                                <strong>Funcionalidades:</strong>
-                                Adição de favoritos, sistema de notas, like/dislike,
-                                filtros por categoria, pesquisa e armazenamento local.
-                            </p>
-
-                            <p>
-                                <strong>Tecnologias:</strong>
-                                React, JavaScript e Tailwind.
-                            </p>
-
-                            <div class="card-buttons">
-                                <a href="https://review-board-iota.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/BrunaBeatriiz/review-board" target="_blank"
-                                    rel="noopener noreferrer">Código</a>
-                            </div>
-                        </div>
-                        <div class="card">
-                            <img src="img/fotoWeather.png" alt="Projeto de tarefas">
-                            <h3>Weather App</h3>
-
-                            <p>
-                                Aplicação de previsão do tempo desenvolvida com React,
-                                permitindo consultar informações meteorológicas por cidade
-                                por meio da API OpenWeather.
-                            </p>
-
-                            <p>
-                                Projeto com foco no consumo de API, gerenciamento de estado
-                                e apresentação dinâmica de dados.
-                            </p>
-
-                            <p>
-                                <strong>Funcionalidades:</strong>
-                                Busca por cidade e consulta de informações meteorológicas.
-                            </p>
-
-                            <p>
-                                <strong>Tecnologias:</strong>
-                                React, JavaScript e Tailwind CSS e OpenWeather API.
-                            </p>
-
-                            <div class="card-buttons">
-                                <a href="https://wearher-app-k2dt.vercel.app/" target="_blank"
-                                    rel="noopener noreferrer">Demo</a>
-                                <a href="https://github.com/BrunaBeatriiz/Wearher-App" target="_blank"
-                                    rel="noopener noreferrer">Código</a>
-                            </div>
-                        </div>
-
-                        <div class="hr"></div>
-
-                        <div id="flex-row">
-                            <div class="card">
-                                <img src="img/jogo.png" alt="Projeto jogo da velha">
-                                <h3>Jogo da velha</h3>
-                                <p>
-                                    Jogo da velha desenvolvido com JavaScript puro, focado na lógica de jogo
-                                    e manipulação do DOM.
-                                </p>
-
-                                <p>
-                                    Projeto utilizado para praticar lógica de programação e interatividade.
-                                </p>
-                                <div class="card-buttons">
-                                    <a href="https://brunabeatriiz.github.io/tic-tac-toe-js/" target="_blank"
-                                        rel="noopener noreferrer">Demo</a>
-                                </div>
-                            </div>
-                            <div class="card">
-                                <img src="img/T0-dotela.png" alt="Projeto lista de tarefas">
-                                <h3>To-do List</h3>
-                                <p>
-                                    Lista de tarefas desenvolvida com HTML, CSS e JavaScript,
-                                    permitindo adicionar, remover e gerenciar tarefas.
-                                </p>
-
-                                <p>
-                                    Projeto com foco em interatividade e manipulação de elementos na tela.
-                                </p>
-                                <div class="card-buttons">
-                                    <a href="https://brunabeatriiz.github.io/todo-list-js/" target="_blank"
-                                        rel="noopener noreferrer">Demo</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div id="center">
-                        <a href="projetos.html" class="btn">
-                            Ver mais projetos <i class="fa-solid fa-arrow-right"></i>
+                        <a href="mailto:brunabeatriz0405@gmail.com" aria-label="E-mail">
+                            <i class="fa-solid fa-envelope"></i>
                         </a>
+
+                        <a href="https://www.linkedin.com/in/bruna-beatriz-4b7b8a365" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+
+                        <a href="https://github.com/BrunaBeatriiz" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
                     </div>
-            </section>
 
-            <section>
-                <h2>Habilidades</h2>
-                <ul class="skills-list">
-                    <li><i class="fab fa-html5"></i> HTML</li>
-                    <li><i class="fab fa-css3-alt"></i> CSS</li>
-                    <li><i class="fab fa-js"></i> JavaScript</li>
-                    <li><i class="fab fa-react"></i> React</li>
-                    <li><i class="fas fa-wind"></i> Tailwind CSS</li>
-                </ul>
-                <h3>Extras</h3>
-                <ul class="skills-list">
-                    <li><i class="fas fa-database"></i> MySQL</li>
-                    <li><i class="fas fa-code"></i> C</li>
-                    <li><i class="fab fa-node-js"></i> Node.js</li>
-                    <li><i class="fab fa-java"></i> Java</li>
-                </ul>
-            </section>
-            <section>
-                <h2>Diferenciais:</h2>
-                <ul class="skills-list">
-                    <li> Projetos práticos publicados e funcionais</li>
-                    <li> Experiência com React e gerenciamento de estado</li>
-                    <li> Consumo de API e manipulação de dados</li>
-                    <li> Versionamento com Git e GitHub</li>
-                    <li> Foco em boas práticas e experiência do usuário (UX)</li>
-                </ul>
-            </section>
-        </main>
-    </div>
+                </div>
+
+            </div>
+
+            <footer class="footer">
+                <small>© 2026 Bruna Beatriz</small>
+                <span>DESIGN • CODE • EXPERIENCE</span>
+            </footer>
+
+        </section>
 
 
-    <footer id="contato">
+    </main>
 
-        <h3>Contato</h3>
-        <div class="contatos">
-            <a href="mailto:brunabeatriz0405@gmail.com">
-                <i class="fa-solid fa-envelope"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/bruna-beatriz-4b7b8a365" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-linkedin"></i>
-            </a>
-
-            <a href="https://github.com/BrunaBeatriiz" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
-        <small>
-            © 2026 Bruna Beatriz
-        </small>
-    </footer>
     <script src="script.js"></script>
 </body>
 
